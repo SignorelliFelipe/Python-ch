@@ -1,0 +1,8 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+<h2>{{ post.titulo }}</h2>
+<p>{{ post.contenido }}</p>
+<p>Autor: {{ post.autor }}</p>
+<p>Categoria: {{ post.categoria }}</p>
+{% endblock %}
